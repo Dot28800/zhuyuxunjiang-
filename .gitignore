@@ -1,0 +1,46 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Flask / local env
+.env
+*.env
+
+# Flutter / Dart
+frontend/.dart_tool/
+frontend/build/
+frontend/.packages
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.pub-cache/
+
+# Android / Gradle
+frontend/android/.gradle/
+frontend/android/app/build/
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# Build artifacts
+*.apk
+
+# Data / model artifacts (adjust as needed)
+backend/data/models/
+backend/data/assets/uploads/
+backend/data/assets/profiles/

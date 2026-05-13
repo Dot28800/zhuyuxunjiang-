@@ -1,0 +1,79 @@
+{
+  "mappings": [
+    {
+      "raw_name": "防水止水条",
+      "standard_name": "防水止水条",
+      "label": "Component"
+    },
+    {
+      "raw_name": "预制构件",
+      "standard_name": "预制构件",
+      "label": "Component"
+    },
+    {
+      "raw_name": "吊装",
+      "standard_name": "吊装",
+      "label": "Process"
+    },
+    {
+      "raw_name": "装配式混凝土结构",
+      "standard_name": "装配式混凝土结构",
+      "label": "Component"
+    },
+    {
+      "raw_name": "验收",
+      "standard_name": "验收",
+      "label": "Process"
+    },
+    {
+      "raw_name": "混凝土预制构件",
+      "standard_name": "预制构件",
+      "label": "Component"
+    },
+    {
+      "raw_name": "节点",
+      "standard_name": "节点",
+      "label": "Component"
+    },
+    {
+      "raw_name": "木结构",
+      "standard_name": "木结构",
+      "label": "Component"
+    },
+    {
+      "raw_name": "安装",
+      "standard_name": "安装",
+      "label": "Process"
+    },
+    {
+      "raw_name": "钢筋",
+      "standard_name": "钢筋",
+      "label": "Component"
+    },
+    {
+      "raw_name": "混凝土节点",
+      "standard_name": "混凝土节点",
+      "label": "Component"
+    },
+    {
+      "raw_name": "浇筑",
+      "standard_name": "浇筑",
+      "label": "Process"
+    },
+    {
+      "raw_name": "台阶走道地砖",
+      "standard_name": "台阶走道地砖",
+      "label": "Component"
+    },
+    {
+      "raw_name": "检验",
+      "standard_name": "检验",
+      "label": "Process"
+    },
+    {
+      "raw_name": "非木结构",
+      "standard_name": "非木结构",
+      "label": "Component"
+    }
+  ]
+}
